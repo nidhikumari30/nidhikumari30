@@ -20,26 +20,26 @@ I am an **Information Technology (Business Informatics)** student at **IIIT Alla
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)[cite: 1]
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / ML & Cloud**  
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![LLMs & RAG](https://img.shields.io/badge/AI-LLMs%20%26%20RAG-brightgreen?style=flat-square)[cite: 1]
+![LLMs & RAG](https://img.shields.io/badge/AI-LLMs%20%26%20RAG-brightgreen?style=flat-square)
 
 **Full-Stack & Databases**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)[cite: 1]
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
 ### 💼 Experience
 
-**Walmart Global Tech** | *Software Engineering Intern* *(May 2026 – Jul 2026)*[cite: 1]
+**Walmart Global Tech** | *Software Engineering Intern* *(May 2026 – Jul 2026)*
 * **Built Hot-Swappable ML Pipeline:** Architected a 3-gate hybrid ML + LLM cascade using Azure OCR, Tribuo ML, and Gemini LLMs to auto-classify 50k+ HR documents with **98% accuracy**[cite: 1].
 * **Optimization & Cost Reduction:** Reduced LLM API costs by **40%** and latency by **60%** while cutting low-confidence retrieval errors by **25%** using custom RAG pipelines[cite: 1].
 * **Human-in-the-Loop Portal:** Shipped a full-stack review portal (Cosmos DB + Azure Blob Storage), saving HR reviewers **15+ hours weekly**[cite: 1].
@@ -48,13 +48,13 @@ I am an **Information Technology (Business Informatics)** student at **IIIT Alla
 
 ### 🚀 High-Impact Projects
 
-* **HackifyLeague** | *React, Node.js, Express, MongoDB*[cite: 1]
-  * Full-stack hackathon platform built to support **1,000+ concurrent users**[cite: 1].
-  * Optimized MongoDB queries and JWT flows to boost backend response speeds by **30%**[cite: 1].
+* **HackifyLeague** | *React, Node.js, Express, MongoDB*
+  * Full-stack hackathon platform built to support **1,000+ concurrent users**
+  * Optimized MongoDB queries and JWT flows to boost backend response speeds by **30%**
 
-* **MediScan** | *TensorFlow, OpenCV, C++, Keras*[cite: 1]
-  * AI-driven prescription handwriting extraction system operating at **92% accuracy**[cite: 1].
-  * Reduced medicine processing time by **80%** for healthcare professionals via automated extraction workflows[cite: 1].
+* **MediScan** | *TensorFlow, OpenCV, C++, Keras*
+  * AI-driven prescription handwriting extraction system operating at **92% accuracy**
+  * Reduced medicine processing time by **80%** for healthcare professionals via automated extraction workflows
 
 ---
 
