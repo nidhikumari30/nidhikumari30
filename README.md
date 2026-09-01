@@ -4,7 +4,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nidhikumari934181@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 
-I am an **Information Technology (Business Informatics)** student at **IIIT Allahabad** (CGPA: 9.4)[cite: 1] with experience in **Full-Stack Development**, **AI/ML Integration**, and **Competitive Programming**. 
+I am an **Information Technology (Business Informatics)** student at **IIIT Allahabad** with experience in **Full-Stack Development**, **AI/ML Integration**, and **Competitive Programming**. 
 
 - 💼 **Incoming Software Engineering Intern** at Walmart Global Tech[cite: 1]
 - 🏆 **National Semifinalist** @ Google Girl Hackathon '25 & Flipkart Grid 7.0[cite: 1]
