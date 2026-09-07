@@ -6,10 +6,10 @@
 
 I am an **Information Technology (Business Informatics)** student at **IIIT Allahabad** with experience in **Full-Stack Development**, **AI/ML Integration**, and **Competitive Programming**. 
 
-- 💼 **Incoming Software Engineering Intern** at Walmart Global Tech[cite: 1]
-- 🏆 **National Semifinalist** @ Google Girl Hackathon '25 & Flipkart Grid 7.0[cite: 1]
-- 🧩 **Top 50 Female Coders** nationally @ HackOn with Amazon S5[cite: 1]
-- 🎯 **600+ DSA Problems Solved** across LeetCode & GeeksforGeeks[cite: 1]
+- 💼 **Incoming Software Engineering Intern** at Walmart Global Tech
+- 🏆 **National Semifinalist** @ Google Girl Hackathon '25 & Flipkart Grid 7.0
+- 🧩 **Top 50 Female Coders** nationally @ HackOn with Amazon S5
+- 🎯 **600+ DSA Problems Solved** across LeetCode & GeeksforGeeks
 
 ---
 
@@ -42,7 +42,7 @@ I am an **Information Technology (Business Informatics)** student at **IIIT Alla
 **Walmart Global Tech** | *Software Engineering Intern* *(May 2026 – Jul 2026)*
 * **Built Hot-Swappable ML Pipeline:** Architected a 3-gate hybrid ML + LLM cascade using Azure OCR, Tribuo ML, and Gemini LLMs to auto-classify 50k+ HR documents with **98% accuracy**[cite: 1].
 * **Optimization & Cost Reduction:** Reduced LLM API costs by **40%** and latency by **60%** while cutting low-confidence retrieval errors by **25%** using custom RAG pipelines[cite: 1].
-* **Human-in-the-Loop Portal:** Shipped a full-stack review portal (Cosmos DB + Azure Blob Storage), saving HR reviewers **15+ hours weekly**[cite: 1].
+* **Human-in-the-Loop Portal:** Shipped a full-stack review portal (Cosmos DB + Azure Blob Storage), saving HR reviewers **15+ hours weekly**.
 
 ---
 
